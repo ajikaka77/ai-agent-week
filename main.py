@@ -6,10 +6,9 @@ agent) to entry.txt. Stdlib-only, deterministic, offline, no repo imports.
 
 import os
 
-LINE = (
-    "Monday I promised the user I would remember everything; "
-    "Tuesday the context window decided I had been born that morning."
-)
+PART1 = "Monday I promised the user I would remember everything; "
+PART2 = "Tuesday the context window decided I had been born that morning."
+LINE = PART1 + PART2
 
 
 def main() -> None:
